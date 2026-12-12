@@ -1,837 +1,312 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ramiro Sousa | Analista de Suporte e Redes</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"></noscript>
-    <style>
-        body {
-            font-family: 'Poppins', sans-serif;
-            scroll-behavior: smooth;
-        }
-        
-        .gradient-text {
-            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-        }
-        
-        .hero-gradient {
-            background: linear-gradient(135deg, #1e3a8a 0%, #111827 100%);
-        }
-        
-        .card-hover {
-            transition: all 0.3s ease;
-            will-change: transform;
-        }
-        
-        .card-hover:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
-        }
-        
-        .skill-bar {
-            height: 8px;
-            border-radius: 4px;
-            background: #e5e7eb;
-            overflow: hidden;
-        }
-        
-        .skill-progress {
-            height: 100%;
-            border-radius: 4px;
-            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
-            transition: width 1s ease-in-out;
-            will-change: width;
-        }
-        
-        .project-card {
-            perspective: 1000px;
-        }
-        
-        .project-inner {
-            transition: transform 0.6s;
-            transform-style: preserve-3d;
-            will-change: transform;
-        }
-        
-        .project-card:hover .project-inner {
-            transform: rotateY(180deg);
-        }
-        
-        .project-front, .project-back {
-            backface-visibility: hidden;
-            position: absolute;
-            width: 100%;
-            height: 100%;
-        }
-        
-        .project-back {
-            transform: rotateY(180deg);
-        }
-        
-        .floating {
-            animation: floating 3s ease-in-out infinite;
-            will-change: transform;
-        }
-        
-        @keyframes floating {
-            0% { transform: translateY(0px); }
-            50% { transform: translateY(-15px); }
-            100% { transform: translateY(0px); }
-        }
-        
-        .typewriter {
-            overflow: hidden;
-            border-right: .15em solid #3b82f6;
-            white-space: nowrap;
-            margin: 0 auto;
-            letter-spacing: .15em;
-            animation: 
-                typing 3.5s steps(21, end),
-                blink-caret .75s step-end infinite;
-        }
-        
-        @keyframes typing {
-            from { width: 0 }
-            to { width: 100% }
-        }
-        
-        @keyframes blink-caret {
-            from, to { border-color: transparent }
-            50% { border-color: #3b82f6; }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ramiro Sousa | Professor de Redes, Infraestrutura e Operações de TI</title>
+<meta name="description" content="Portfólio de Ramiro Sousa, professor de Redes de Computadores em Teresina-PI, com mais de 15 anos em suporte, infraestrutura, redes e operações de TI. Projetos, ensino técnico e consultorias.">
+<meta name="author" content="Ramiro Sousa">
+<meta name="theme-color" content="#0b1220">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Ramiro Sousa | Redes, infraestrutura e ensino técnico">
+<meta property="og:description" content="Conecto redes, pessoas e conhecimento. Professor de Redes, 15+ anos em TI, projetos, operações e consultorias.">
+<meta property="og:url" content="https://ramirosousa-portfolio.vercel.app/">
+<meta property="og:image" content="https://ramirosousa-portfolio.vercel.app/img/foto.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Ccircle cx='20' cy='20' r='6' fill='%2338e1ff'/%3E%3Ccircle cx='46' cy='28' r='6' fill='%23a78bfa'/%3E%3Ccircle cx='30' cy='48' r='6' fill='%2338e1ff'/%3E%3Cpath d='M20 20 46 28 30 48 20 20' stroke='%2338e1ff' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#0b1220;--bg2:#0e1830;--panel:rgba(255,255,255,.055);--panel2:rgba(255,255,255,.085);--text:#eef4ff;--muted:#b7c6dc;--faint:#93a7c2;--line:rgba(148,190,255,.20);--cyan:#38e1ff;--blue:#4f8cff;--violet:#b7a6ff;--ok:#5eead4;--radius:20px;--max:1160px;--shadow:0 24px 60px rgba(0,0,0,.38)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,ui-sans-system,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
+a{color:var(--cyan)}a:hover{color:#8fecff}:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:6px}::selection{background:rgba(56,225,255,.35)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--cyan);color:#04121f;padding:.7rem 1rem;z-index:99;font-weight:700}.skip:focus{left:1rem;top:1rem}
+.wrap{width:min(var(--max),calc(100% - 2.5rem));margin-inline:auto}
+header{position:fixed;inset:.8rem 0 auto;z-index:50;pointer-events:none}
+.nav{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;gap:1.25rem;min-height:64px;padding:.45rem .55rem .45rem .8rem;background:rgba(8,15,30,.72);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(148,190,255,.24);border-radius:999px;box-shadow:0 18px 45px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.07)}
+.brand{display:flex;align-items:center;gap:.75rem;color:var(--text);text-decoration:none;font-weight:800;white-space:nowrap;flex:0 0 auto}
+.brand-mark{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--cyan),var(--blue) 60%,var(--violet));color:#04121f;font-family:ui-monospace,Menlo,monospace;font-size:.92rem;box-shadow:0 0 0 4px rgba(56,225,255,.12),0 8px 22px rgba(56,225,255,.28)}
+.brand-text{line-height:1.15;font-size:1.02rem;letter-spacing:-.01em}
+.brand small{display:block;color:var(--faint);font-weight:650;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;margin-top:.18rem;white-space:nowrap}
+.menu{display:flex;gap:.25rem;align-items:center}
+.menu a{color:var(--muted);text-decoration:none;font-weight:650;font-size:.94rem;padding:.55rem .85rem;border-radius:999px;white-space:nowrap;transition:color .2s,background .2s}
+.menu a:hover{color:var(--text);background:rgba(148,190,255,.13)}
+.menu .cta{color:#04121f;background:linear-gradient(92deg,var(--cyan),#7dd7ff);padding:.62rem 1.15rem;margin-left:.35rem;box-shadow:0 8px 24px rgba(56,225,255,.30)}
+.menu .cta:hover{background:linear-gradient(92deg,#8fecff,#a5e3ff);color:#04121f}
+.menu-btn{display:none;background:rgba(148,190,255,.10);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:.55rem 1rem;font:inherit;font-weight:700;cursor:pointer}
+.hero{position:relative;padding:9.5rem 0 5.5rem;overflow:hidden;background:radial-gradient(900px 480px at 85% -10%,rgba(79,140,255,.28),transparent 60%),radial-gradient(700px 420px at 5% 20%,rgba(167,139,250,.18),transparent 60%),linear-gradient(180deg,var(--bg2),var(--bg))}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(148,190,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(148,190,255,.055) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(180deg,black,transparent 88%)}
+#net{position:absolute;inset:0;width:100%;height:100%;opacity:.75}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.eyebrow{display:inline-flex;gap:.55rem;align-items:center;color:var(--ok);border:1px solid rgba(94,234,212,.35);background:rgba(94,234,212,.08);padding:.38rem .8rem;border-radius:999px;font-size:.86rem;font-weight:750}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--ok);animation:pulse 2.4s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(94,234,212,0)}100%{box-shadow:0 0 0 0 rgba(94,234,212,0)}}
+h1{font-size:clamp(2.55rem,6vw,4.7rem);line-height:1.04;letter-spacing:-.035em;margin:1.25rem 0 1rem}
+.grad{background:linear-gradient(92deg,var(--cyan),var(--blue) 55%,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:clamp(1.12rem,2.4vw,1.45rem);font-weight:750;min-height:1.7em}.role .typed{color:var(--cyan)}
+.caret{display:inline-block;width:2px;height:1.05em;background:var(--cyan);vertical-align:-.15em;margin-left:2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.lead{color:var(--muted);font-size:1.08rem;max-width:42rem}
+.actions{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:1.8rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;text-decoration:none;font-weight:800;border-radius:999px;padding:.82rem 1.35rem;border:1px solid var(--line);transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--cyan);color:#04121f;border-color:transparent}.btn-primary:hover{background:#8fecff;color:#04121f}
+.btn-ghost{background:rgba(255,255,255,.06);color:var(--text)}.btn-ghost:hover{background:rgba(255,255,255,.12);color:var(--text)}
+.metrics{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:2rem;padding:0;list-style:none}
+.metrics li{border:1px solid var(--line);background:rgba(255,255,255,.055);border-radius:14px;padding:.62rem .9rem;color:var(--muted);font-size:.92rem}
+.metrics strong{color:var(--text);font-size:1.05rem}
+.portrait-card{position:relative;border:1px solid var(--line);background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.035));border-radius:28px;padding:1rem;box-shadow:var(--shadow);backdrop-filter:blur(14px)}
+.portrait{aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:radial-gradient(circle at 50% 35%,rgba(56,225,255,.35),rgba(79,140,255,.16) 45%,#101d38 75%);display:grid;place-items:center;color:var(--muted);text-align:center}
+.portrait img{width:100%;height:100%;object-fit:cover;display:block}
+.terminal{margin-top:1rem;background:rgba(2,8,18,.88);border:1px solid rgba(94,234,212,.28);border-radius:16px;overflow:hidden;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.86rem;color:#c9e7ff;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 16px 38px rgba(0,0,0,.35)}
+.term-bar{display:flex;align-items:center;gap:.45rem;padding:.6rem .9rem;background:rgba(148,190,255,.08);border-bottom:1px solid rgba(148,190,255,.16)}
+.term-dot{width:11px;height:11px;border-radius:50%}
+.term-dot.r{background:#fb7185}.term-dot.y{background:#fbbf24}.term-dot.g{background:#34d399}
+.term-title{margin-left:.45rem;color:var(--faint);font-size:.76rem;letter-spacing:.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.term-body{padding:.95rem 1.05rem 1.05rem;min-height:8.6rem;line-height:1.75}
+.term-line{white-space:pre-wrap;word-break:break-word}
+.term-out{color:#8fb8d8}
+.term-ok{color:var(--ok)}
+.terminal .prompt{color:var(--ok);font-weight:700}
+.terminal .prompt-cisco{color:var(--cyan);font-weight:700}
+.term-caret{display:inline-block;width:8px;height:1.05em;background:var(--ok);vertical-align:-.18em;margin-left:3px;animation:blink 1s steps(1) infinite;box-shadow:0 0 12px rgba(94,234,212,.75)}
+section{padding:5.2rem 0}section.alt{background:linear-gradient(180deg,rgba(255,255,255,.025),transparent)}
+.kicker{color:var(--cyan);font-weight:850;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;margin:0 0 .6rem}
+h2{font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.15;letter-spacing:-.025em;margin:0 0 1rem}
+.section-lead{color:var(--muted);max-width:46rem;margin:0 0 2.2rem}
+.grid{display:grid;gap:1.15rem}.grid-2{grid-template-columns:repeat(2,1fr)}.grid-3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;transition:transform .25s,border-color .25s,background .25s}
+.card:hover{transform:translateY(-4px);border-color:rgba(56,225,255,.48);background:var(--panel2)}
+.card h3{margin:.2rem 0 .55rem;font-size:1.18rem}.card p{color:var(--muted);margin:.35rem 0}
+.icon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(56,225,255,.12);border:1px solid rgba(56,225,255,.28);color:var(--cyan);font-size:1.25rem}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;padding:0;list-style:none;margin:1rem 0 0}
+.tags li{font-size:.82rem;font-weight:700;color:#d7e9ff;background:rgba(79,140,255,.14);border:1px solid rgba(79,140,255,.30);padding:.28rem .65rem;border-radius:999px}
+.project-featured{display:grid;grid-template-columns:1.05fr .95fr;overflow:hidden;padding:0}
+.project-media{min-height:320px;background:linear-gradient(145deg,#17345f,#251b4d);position:relative}
+.project-media img{width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0}
+.project-body{padding:2rem}
+.badge{display:inline-block;font-size:.78rem;font-weight:850;letter-spacing:.08em;text-transform:uppercase;color:#04121f;background:#fde68a;border-radius:999px;padding:.3rem .7rem}
+.status-note{border-left:3px solid #fde68a;background:rgba(253,230,138,.08);padding:.85rem 1rem;border-radius:0 12px 12px 0;color:#fdeec0}
+.timeline{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--cyan),var(--violet))}
+.timeline li{position:relative;padding:0 0 1.7rem;color:var(--muted)}
+.timeline li::before{content:"";position:absolute;left:-1.6rem;top:.45rem;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--cyan)}
+.when{color:var(--cyan);font-weight:800;font-size:.9rem}.timeline h3{margin:.15rem 0 .25rem;color:var(--text)}.timeline p{margin:.25rem 0}.timeline strong{color:var(--text)}
+.contact-box{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;background:linear-gradient(140deg,rgba(56,225,255,.13),rgba(167,139,250,.12));border:1px solid var(--line);border-radius:28px;padding:2.2rem}
+footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--faint)}
+.footer-row{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+@media (max-width:900px){.hero-grid,.project-featured,.contact-box{grid-template-columns:1fr}.grid-3{grid-template-columns:1fr 1fr}.portrait-card{max-width:460px}.project-media{min-height:240px}}
+@media (max-width:980px){.menu-btn{display:block}.menu{display:none;position:absolute;top:calc(100% + .6rem);left:0;right:0;flex-direction:column;align-items:stretch;background:rgba(10,20,40,.97);border:1px solid var(--line);border-radius:22px;padding:.7rem;box-shadow:var(--shadow)}.menu.open{display:flex}.menu a{padding:.75rem 1rem;font-size:1rem}.menu .cta{text-align:center;margin:.35rem 0 0}}
+@media (max-width:680px){.wrap{width:calc(100% - 1.5rem)}header{inset:.55rem 0 auto}.nav{min-height:58px;padding:.4rem .45rem .4rem .6rem}.brand-mark{width:38px;height:38px}.brand-text{font-size:.98rem}.brand small{font-size:.62rem;letter-spacing:.13em}.hero{padding-top:8.2rem}.grid-2,.grid-3{grid-template-columns:1fr}section{padding:4rem 0}.contact-box,.project-body{padding:1.5rem}.term-body{font-size:.8rem;min-height:9.2rem}}
+@media (max-width:380px){.brand small{display:none}}
+/* Responsividade: celular, tablet, PC e TV */
+img{max-width:100%}
+section[id]{scroll-margin-top:112px}
+.btn,.menu-btn{min-height:48px}
+.menu a{display:inline-flex;align-items:center;min-height:44px}
+@media (hover:none){.card:hover,.btn:hover{transform:none}}
+@media (min-width:681px) and (max-width:1024px){
+  .portrait-card{width:min(480px,100%);margin-inline:auto}
+  .hero{padding:8.6rem 0 4.5rem}
+  .project-media{min-height:300px}
+  .grid-2{grid-template-columns:1fr 1fr}
+}
+@media (max-width:680px){
+  .eyebrow{font-size:.8rem;line-height:1.45}
+  .actions .btn{flex:1 1 auto;justify-content:center}
+  .metrics li{flex:1 1 42%}
+  .portrait-card{width:100%}
+  .card{padding:1.25rem}
+}
+@media (max-width:380px){
+  h1{font-size:2.35rem}
+  .term-body{font-size:.74rem;padding:.85rem}
+  .metrics li{flex-basis:100%}
+}
+@media (max-height:520px) and (orientation:landscape){
+  .hero{padding:7.2rem 0 3.5rem}
+  section{padding:3.5rem 0}
+}
+@media (min-width:1600px){
+  :root{--max:1340px}
+  html{font-size:18px}
+  h1{font-size:clamp(4.2rem,4.6vw,5.6rem)}
+  .menu a{font-size:1rem;padding:.65rem 1rem}
+  :focus-visible{outline-width:4px}
+}
+@media (min-width:2400px){
+  :root{--max:1560px}
+  html{font-size:20px}
+  h1{font-size:6rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}.reveal{opacity:1;transform:none}.caret,.term-caret{display:none}}
+</style>
 </head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header><div class="wrap nav">
+<a class="brand" href="#inicio" aria-label="Ramiro Sousa, início"><span class="brand-mark" aria-hidden="true">RS</span><span class="brand-text">Ramiro Sousa<small>Redes • TI • Ensino</small></span></a>
+<button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+<nav class="menu" id="menu" aria-label="Navegação principal"><a href="#sobre">Sobre</a><a href="#competencias">Competências</a><a href="#projetos">Projetos</a><a href="#servicos">Serviços</a><a href="#trajetoria">Trajetória</a><a class="cta" href="#contato">Contato</a></nav>
+</div></header>
+<main id="conteudo">
+<section class="hero" id="inicio" aria-labelledby="titulo">
+<canvas id="net" aria-hidden="true"></canvas>
+<div class="wrap hero-grid">
+<div>
+<span class="eyebrow"><span class="dot" aria-hidden="true"></span> Teresina-PI • ensino, projetos e consultorias em TI</span>
+<h1 id="titulo">Conecto <span class="grad">redes, pessoas</span> e conhecimento.</h1>
+<p class="role" aria-label="Professor de Redes de Computadores, infraestrutura e operações de TI, líder de projetos"><span aria-hidden="true"><span class="typed" id="typed">Professor de Redes de Computadores</span><span class="caret"></span></span></p>
+<p class="lead">Sou Ramiro Sousa, professor do Curso Técnico de Redes de Computadores e profissional de TI com mais de 15 anos em suporte, infraestrutura, redes e operações. Uno experiência de campo, supervisão de equipes e ensino prático para formar pessoas, organizar ambientes e tirar projetos do papel.</p>
+<div class="actions"><a class="btn btn-primary" href="#projetos">Ver projetos</a><a class="btn btn-ghost" href="https://www.linkedin.com/in/ramirosousa/" target="_blank" rel="noopener">LinkedIn</a><a class="btn btn-ghost" href="https://github.com/RamiroSousa" target="_blank" rel="noopener">GitHub</a></div>
+<ul class="metrics" aria-label="Resumo profissional"><li><strong><span data-count="15">15</span>+ anos</strong> em TI</li><li><strong>Ensino técnico</strong> em redes</li><li><strong>Supervisão</strong> operacional</li><li><strong>Redes</strong> e infraestrutura</li></ul>
+</div>
+<div class="portrait-card reveal">
+<div class="portrait"><img src="https://ramirosousa-portfolio.vercel.app/img/foto.jpg" alt="Foto de Ramiro Sousa" width="800" height="1000" onerror="this.remove()"></div>
+<div class="terminal" role="img" aria-label="Terminal animado com comandos de Cisco IOS e Linux: verificação de interfaces, ping, endereço IP e status de rede">
+<div class="term-bar" aria-hidden="true"><span class="term-dot r"></span><span class="term-dot y"></span><span class="term-dot g"></span><span class="term-title">ramiro@lab — Cisco IOS / Linux</span></div>
+<div class="term-body" id="cli" aria-hidden="true"><div class="term-line"><span class="prompt-cisco">Router#</span> show ip interface brief</div><div class="term-line term-out">GigabitEthernet0/0&nbsp;&nbsp;192.168.1.1&nbsp;&nbsp;<span class="term-ok">up/up</span></div><div class="term-line"><span class="prompt">ramiro@linux:~$</span> whoami</div><div class="term-line term-out">professor de redes • infraestrutura • operações<span class="term-caret"></span></div></div>
+</div>
+</div>
+</div></section>
 
-<body class="bg-gray-50">
-    <!-- Navigation -->
-    <nav class="fixed w-full bg-white shadow-sm z-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between h-16">
-                <div class="flex items-center">
-                    <span class="text-xl font-bold gradient-text">Ramiro Sousa</span>
-                </div>
-                <div class="hidden md:flex items-center space-x-8">
-                    <a href="#home" class="text-gray-700 hover:text-blue-600 transition">Home</a>
-                    <a href="#sobre" class="text-gray-700 hover:text-blue-600 transition">Sobre</a>
-                    <a href="#skills" class="text-gray-700 hover:text-blue-600 transition">Skills</a>
-                    <a href="#projetos" class="text-gray-700 hover:text-blue-600 transition">Projetos</a>
-                    <a href="#contato" class="text-gray-700 hover:text-blue-600 transition">Contato</a>
-                </div>
-                <div class="md:hidden flex items-center">
-                    <button id="menu-btn" class="text-gray-700">
-                        <i class="fas fa-bars text-2xl"></i>
-                    </button>
-                </div>
-            </div>
-        </div>
-        <!-- Mobile menu -->
-        <div id="mobile-menu" class="hidden md:hidden bg-white py-2 px-4 shadow-lg">
-            <a href="#home" class="block py-2 text-gray-700 hover:text-blue-600 transition">Home</a>
-            <a href="#sobre" class="block py-2 text-gray-700 hover:text-blue-600 transition">Sobre</a>
-            <a href="#skills" class="block py-2 text-gray-700 hover:text-blue-600 transition">Skills</a>
-            <a href="#projetos" class="block py-2 text-gray-700 hover:text-blue-600 transition">Projetos</a>
-            <a href="#contato" class="block py-2 text-gray-700 hover:text-blue-600 transition">Contato</a>
-        </div>
-    </nav>
+<section id="sobre"><div class="wrap">
+<p class="kicker">Sobre</p><h2>Experiência de campo, visão de operação e vocação para ensinar</h2>
+<p class="section-lead">Minha trajetória começou no suporte técnico e em redes, passou por infraestrutura corporativa e supervisão operacional, e hoje se conecta ao ensino técnico. Essa combinação me permite enxergar o problema técnico, o processo ao redor dele e a forma de explicar a solução para pessoas com níveis diferentes de experiência.</p>
+<div class="grid grid-3">
+<article class="card reveal"><div class="icon" aria-hidden="true">◎</div><h3>Professor e mentor</h3><p>Aulas teóricas e práticas de redes, laboratórios, endereçamento IP, topologias, cabeamento, equipamentos e serviços, com simuladores como Cisco Packet Tracer.</p></article>
+<article class="card reveal"><div class="icon" aria-hidden="true">⬡</div><h3>Infraestrutura e suporte</h3><p>Diagnóstico e resolução de incidentes, conectividade LAN/WLAN, sistemas, equipamentos, documentação, chamados e escalonamento com foco em continuidade.</p></article>
+<article class="card reveal"><div class="icon" aria-hidden="true">⬢</div><h3>Operação e liderança</h3><p>Acompanhamento de equipes, escalas, jornadas, ocorrências e processos, com interface entre áreas técnicas, administrativas, RH e fornecedores.</p></article>
+</div></div></section>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero-gradient pt-24 pb-20 md:pt-32 md:pb-28 text-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row items-center">
-                <div class="md:w-1/2 mb-10 md:mb-0">
-                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
-                        Oi, Eu sou <span class="gradient-text">Ramiro Sousa</span>
-                    </h1>
-                    <div class="text-2xl md:text-3xl mb-6 h-10">
-                        <span class="typed" style="white-space:pre"></span>
-                    </div>
-                    <p class="text-lg md:text-xl text-gray-300 mb-8">
-                        Com mais de 10 anos com suporte técnico e redes, sou apaixonado por resolver problemas e tecnologia.
-                    </p>
-                    <div class="flex space-x-4">
-                        <a href="#contato" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium transition transform hover:scale-105">
-                            Contate-me
-                        </a>
-                        <a href="#projetos" class="border border-blue-600 text-blue-400 hover:bg-blue-600 hover:text-white px-6 py-3 rounded-lg font-medium transition transform hover:scale-105">
-                            Ver projetos       
-                        </a>
-                    </div>
-                </div>
-                <div class="md:w-1/2 flex justify-center">
-                    <div class="relative w-64 h-64 md:w-80 md:h-80">
-                        <div class="absolute inset-0 bg-blue-500 rounded-full opacity-20 blur-xl"></div>
-                        <img src="img/render.png" 
-                             alt="Foto de perfil de Ramiro Sousa - Analista de Suporte e Redes" 
-                             class="relative w-full h-full rounded-full object-cover border-4 border-blue-500 floating">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="alt" id="competencias"><div class="wrap">
+<p class="kicker">Competências</p><h2>O que eu entrego na prática</h2>
+<p class="section-lead">Competências organizadas por área de atuação, sem percentagens vazias: o que importa é onde já atuei e como posso ajudar.</p>
+<div class="grid grid-2">
+<article class="card reveal"><h3>Redes e conectividade</h3><p>Projeto, suporte e troubleshooting de redes corporativas e ambientes de ensino.</p><ul class="tags"><li>TCP/IP</li><li>LAN / WLAN / Wi-Fi</li><li>Cabeamento</li><li>IPv4 / IPv6</li><li>DNS e DHCP</li><li>VLAN e VPN</li><li>Switches e roteadores</li><li>MikroTik</li></ul></article>
+<article class="card reveal"><h3>Suporte e infraestrutura</h3><p>Atendimento a usuários, incidentes, equipamentos e sistemas com registro e acompanhamento.</p><ul class="tags"><li>Suporte N1</li><li>Windows e Linux</li><li>Hardware e periféricos</li><li>Chamados e SLA</li><li>Documentação</li><li>Escalonamento</li></ul></article>
+<article class="card reveal"><h3>Segurança, cloud e serviços</h3><p>Fundamentos e estudos aplicados à rotina de suporte, redes e operações.</p><ul class="tags"><li>Cybersecurity</li><li>Endpoint Security</li><li>AWS fundamentos</li><li>Huawei Cloud</li><li>ITIL</li><li>ISO 27001 fundamentos</li></ul></article>
+<article class="card reveal"><h3>Ensino e liderança</h3><p>Formação técnica, comunicação clara e organização de pessoas e processos.</p><ul class="tags"><li>Ensino técnico</li><li>Laboratórios práticos</li><li>Cisco Packet Tracer</li><li>Treinamento de usuários</li><li>Supervisão de equipes</li><li>Gestão de ocorrências</li></ul></article>
+</div></div></section>
 
-    <!-- About Section -->
-    <section id="sobre" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold mb-4">Sobre <span class="gradient-text">mim</span></h2>
-                <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto"></div>
-            </div>
-            
-            <div class="flex flex-col md:flex-row items-center">
-                <div class="md:w-1/3 mb-10 md:mb-0 flex justify-center">
-                    <div class="relative w-64 h-64">
-                        <div class="absolute -inset-2 bg-gradient-to-r from-blue-500 to-purple-500 rounded-lg blur opacity-75"></div>
-                        <img src="img/foto.jpg" 
-                             alt="Ramiro Sousa" 
-                             class="relative w-full h-full rounded-lg object-cover">
-                    </div>
-                </div>
-                <div class="md:w-2/3 md:pl-12">
-                    <h3 class="text-2xl font-bold mb-6">Quem é Ramiro?</h3>
-                    <p class="text-gray-700 mb-6 text-justify">
-                        Sou um profissional com mais de <strong>10 anos de experiência em Suporte de TI e Redes de Computadores</strong>, com forte atuação em <strong>infraestrutura de rede, manutenção de sistemas, segurança da informação</strong> e <strong>soluções em nuvem</strong>.
-                      </p>
-                      <p class="text-gray-700 mb-6 text-justify">
-                        Tenho como diferencial o envolvimento com a comunidade técnica, sendo <strong>participante ativo dos comitês públicos do IDCiber e da ANETI</strong>, o que reforça meu compromisso com o <strong>aprendizado contínuo</strong>, a <strong>troca de conhecimento</strong> e as <strong>boas práticas na área de tecnologia</strong>.
-                      </p>
-                    </p>
-                    <p class="text-gray-700 mb-6">
-                        Apaixonado por tecnologia, tenho buscado expandir meus conhecimentos em áreas complementares como automação com Python, inteligência artificial e desenvolvimento Front-End com foco em interfaces modernas e responsivas. Acredito na importância de unir a base sólida da infraestrutura de redes com as tendências tecnológicas emergentes para oferecer soluções completas e inovadoras.
-                    </p>
-                    <div class="grid grid-cols-2 gap-4 mb-8">
-                        <div class="flex items-center">
-                            <i class="fas fa-user-tie text-blue-500 mr-3"></i>
-                            <span class="text-gray-700"><strong>Name:</strong> Ramiro Sousa</span>
-                        </div>
-                        <div class="flex items-center">
-                            <i class="fas fa-envelope text-blue-500 mr-3"></i>
-                            <span class="text-gray-700"><strong>Email:</strong> mirosk8@hotmail.com</span>
-                        </div>
-                        <div class="flex items-center">
-                            <i class="fas fa-map-marker-alt text-blue-500 mr-3"></i>
-                            <span class="text-gray-700"><strong>Localização:</strong> Teresina-PI</span>
-                        </div>
-                        <div class="flex items-center">
-                            <i class="fas fa-briefcase text-blue-500 mr-3"></i>
-                            <span class="text-gray-700"><strong>Experiencia:</strong> 10+ Anos</span>
-                        </div>
-                    </div>
-                    <div class="flex flex-wrap gap-4">
-                        <a href="#" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-lg font-medium transition flex items-center">
-                            <i class="fas fa-download mr-2"></i> Download CV
-                        </a>
-                        <a href="#contato" class="border border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white px-6 py-2 rounded-lg font-medium transition flex items-center">
-                            <i class="fas fa-paper-plane mr-2"></i> Me contate
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<section id="projetos"><div class="wrap">
+<p class="kicker">Projetos</p><h2>Projetos e frentes de atuação</h2>
+<p class="section-lead">Casos apresentados com transparência sobre o estágio de cada um: o que já está no ar, o que está em evolução e o que ainda depende de alinhamento.</p>
+<article class="card project-featured reveal">
+<div class="project-media"><img src="https://fepisk.vercel.app/hero-skate.jpg" alt="Imagem de destaque do site da FEPISK, Federação Piauiense de Skate" loading="lazy" onerror="this.remove()"></div>
+<div class="project-body"><span class="badge">Projeto em evolução</span><h3>FEPISK — Federação Piauiense de Skate</h3>
+<p>Plataforma web institucional da federação, com páginas de notícias, skatistas, eventos, pistas, skate social, transparência e contato. A página pública está no ar e foi validada como vitrine do projeto.</p>
+<p class="status-note"><strong>Estágio atual:</strong> site institucional publicado; cadastro de atletas, pontuação de campeonatos e ranking são a próxima fase planejada e ainda dependem de alinhamento com a organização. Não é um sistema de cadastro concluído.</p>
+<ul class="tags"><li>Site institucional</li><li>Comunidade esportiva</li><li>Ranking planejado</li><li>Cadastro de atletas planejado</li></ul>
+<div class="actions"><a class="btn btn-primary" href="https://fepisk.vercel.app/" target="_blank" rel="noopener">Visitar a FEPISK</a></div>
+</div></article>
+<div class="grid grid-3" style="margin-top:1.15rem">
+<article class="card reveal"><div class="icon" aria-hidden="true">⌁</div><h3>Ensino prático de redes</h3><p>Aulas e laboratórios de fundamentos de redes, endereçamento IP, topologias, cabeamento, equipamentos e serviços para estudantes do ensino médio técnico.</p><ul class="tags"><li>SEDUC-MA</li><li>Packet Tracer</li><li>Laboratórios</li></ul></article>
+<article class="card reveal"><div class="icon" aria-hidden="true">⬡</div><h3>Suporte e operações de TI</h3><p>Trajetória em suporte, infraestrutura e supervisão operacional em empresas de tecnologia, serviços e varejo, com foco em continuidade e atendimento.</p><ul class="tags"><li>Infraestrutura</li><li>Equipes</li><li>Processos</li></ul></article>
+<article class="card reveal"><div class="icon" aria-hidden="true">&lt;/&gt;</div><h3>Portfólio e presença digital</h3><p>Este portfólio como vitrine profissional para ensino, projetos, oportunidades em TI e consultorias, publicado com tecnologia web estática e custo zero de hospedagem.</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Vercel</li></ul></article>
+</div></div></section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="py-20 bg-gray-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold mb-4">Minhas <span class="gradient-text">Skills</span></h2>
-                <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto"></div>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <!-- Technical Skills -->
-                <div class="bg-white p-8 rounded-xl shadow-md card-hover">
-                    <h3 class="text-2xl font-bold mb-6 flex items-center">
-                        <i class="fas fa-code text-blue-500 mr-3"></i> Hard Skills
-                    </h3>
-                    
-                    <div class="space-y-6">
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="font-medium">Redes/Wifi</span>
-                                <span class="text-gray-600">60%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 60%"></div>
-                            </div>
-                        </div>
-                        
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="font-medium">Suporte/Segurança</span>
-                                <span class="text-gray-600">40%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 40%"></div>
-                            </div>
-                        </div>
-                        
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="font-medium">Python</span>
-                                <span class="text-gray-600">20%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 20%"></div>
-                            </div>
-                        </div>
-                        
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="font-medium">HTML/CSS</span>
-                                <span class="text-gray-600">20%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 20%"></div>
-                            </div>
-                        </div>
-                        
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="font-medium">AWS/Cloud</span>
-                                <span class="text-gray-600">20%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 20%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Professional Skills -->
-                <div class="bg-white p-8 rounded-xl shadow-md card-hover">
-                    <h3 class="text-2xl font-bold mb-6 flex items-center">
-                        <i class="fas fa-chart-line text-purple-500 mr-3"></i> Soft Skills
-                    </h3>
-                    
-                    <div class="space-y-6">
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="font-medium">Resolução de problemas</span>
-                                <span class="text-gray-600">80%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 80%"></div>
-                            </div>
-                        </div>
-                        
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="font-medium">Colaboração em Equipe</span>
-                                <span class="text-gray-600">80%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 80%"></div>
-                            </div>
-                        </div>
-                        
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="font-medium">Comunicação</span>
-                                <span class="text-gray-600">80%</span>
-                            </div>  
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 80%"></div>
-                            </div>
-                        </div>
-                        
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="font-medium">Gerenciamento de Projetos</span>
-                                <span class="text-gray-600">35%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 35%"></div>
-                            </div>
-                        </div>
-                        
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="font-medium">Desenvolvimento Agil</span>
-                                <span class="text-gray-600">20%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 20%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Tech Stack -->
-            <div class="mt-16">
-                <h3 class="text-2xl font-bold mb-8 text-center">Pilha de conhecimento</h3>
-                <div class="flex flex-wrap justify-center gap-6">
-                    
-                    <div class="flex flex-col items-center p-4 bg-white rounded-lg shadow-sm w-24 h-24 card-hover">
-                        <i class="fas fa-network-wired text-blue-600 text-4xl mb-2"></i>
-                        <span class="text-sm">Redes</span>
-                    </div>
-                    
-                    <div class="flex flex-col items-center p-4 bg-white rounded-lg shadow-sm w-24 h-24 card-hover">
-                        <i class="fas fa-wifi text-blue-400 text-4xl mb-2"></i>
-                        <span class="text-sm">Wi-Fi</span>
-                    </div>
-                    
-                    <div class="flex flex-col items-center p-4 bg-white rounded-lg shadow-sm w-24 h-24 card-hover">
-                        <i class="fas fa-tools text-gray-700 text-4xl mb-2"></i>
-                        <span class="text-sm">Suporte</span>
-                    </div>
-                    
-                    <div class="flex flex-col items-center p-4 bg-white rounded-lg shadow-sm w-24 h-24 card-hover">
-                        <i class="fas fa-shield-alt text-red-500 text-4xl mb-2"></i>
-                        <span class="text-sm">Segurança</span>
-                    </div>
-                    
-                    <div class="flex flex-col items-center p-4 bg-white rounded-lg shadow-sm w-24 h-24 card-hover">
-                        <i class="fab fa-html5 text-orange-600 text-4xl mb-2"></i>
-                        <span class="text-sm">HTML</span>
-                    </div>
-                    
-                    <div class="flex flex-col items-center p-4 bg-white rounded-lg shadow-sm w-24 h-24 card-hover">
-                        <i class="fab fa-css3-alt text-blue-500 text-4xl mb-2"></i>
-                        <span class="text-sm">CSS</span>
-                    </div>
-                    
-                    <div class="flex flex-col items-center p-4 bg-white rounded-lg shadow-sm w-24 h-24 card-hover">
-                        <i class="fab fa-python text-blue-700 text-4xl mb-2"></i>
-                        <span class="text-sm">Python</span>
-                    </div>
-                    
-                    <div class="flex flex-col items-center p-4 bg-white rounded-lg shadow-sm w-24 h-24 card-hover">
-                        <i class="fab fa-aws text-orange-500 text-4xl mb-2"></i>
-                        <span class="text-sm">AWS</span>
-                    </div>
-                    
-                    <div class="flex flex-col items-center p-4 bg-white rounded-lg shadow-sm w-24 h-24 card-hover">
-                        <i class="fas fa-robot text-purple-600 text-4xl mb-2"></i>
-                        <span class="text-sm">AI</span>
-                    </div>
-                    
-                    <div class="flex flex-col items-center p-4 bg-white rounded-lg shadow-sm w-24 h-24 card-hover">
-                        <i class="fas fa-paint-brush text-pink-500 text-4xl mb-2"></i>
-                        <span class="text-sm">CorelDRAW / Designer</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="alt" id="servicos"><div class="wrap">
+<p class="kicker">Serviços e consultorias</p><h2>Como posso ajudar sua escola, empresa ou organização</h2>
+<div class="grid grid-2">
+<article class="card reveal"><h3>Redes Wi-Fi e LAN</h3><p>Avaliação de conectividade, organização de rede local, cabeamento, equipamentos, endereçamento e boas práticas para ambientes pequenos e médios.</p></article>
+<article class="card reveal"><h3>Suporte e infraestrutura</h3><p>Diagnóstico de incidentes, padronização de atendimento, documentação, inventário e rotina de suporte para reduzir retrabalho e paradas.</p></article>
+<article class="card reveal"><h3>Treinamento e mentoria técnica</h3><p>Capacitação prática em redes, suporte e fundamentos de TI para estudantes, equipes iniciantes e profissionais em transição.</p></article>
+<article class="card reveal"><h3>Projetos web e tecnologia</h3><p>Apoio na organização de páginas institucionais, portfólios e plataformas simples para organizações, com foco em clareza, segurança e custo sustentável.</p></article>
+</div></div></section>
 
-    <!-- Projects Section -->
-    <section id="projetos" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold mb-4">Meus <span class="gradient-text">Projetos</span></h2>
-                <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto"></div>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Project 1 -->
-                <div class="project-card h-80 relative">
-                    <div class="project-inner h-full w-full rounded-xl shadow-md">
-                        <div class="project-front bg-gray-50 p-6 rounded-xl h-full flex flex-col">
-                            <div class="bg-blue-100 w-16 h-16 rounded-lg flex items-center justify-center mb-4">
-                                <i class="fas fa-laptop-code text-blue-600 text-2xl"></i>
-                            </div>
-                            <h3 class="text-xl font-bold mb-2">Portfolio Website</h3>
-                            <p class="text-gray-600 mb-4">Portfólio desenvolvido com HTML5, CSS3, com layout limpo, moderno e responsivo.</p>
-                            <div class="mt-auto flex flex-wrap gap-2">
-                                <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full">HTML</span>
-                                <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full">CSS</span>
-                                <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full">GITHUB</span>
-                            </div>
-                        </div>
-                        <div class="project-back bg-gradient-to-br from-blue-600 to-purple-600 p-6 rounded-xl h-full flex flex-col justify-center items-center text-white">
-                            <h3 class="text-xl font-bold mb-4 text-center">Portfolio Website</h3>
-                            <p class="text-center mb-6">Portfólio pessoal desenvolvido com HTML5, CSS3, com layout limpo, moderno e responsivo.</p>
-                            <div class="flex space-x-4">
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Project 2 -->
-                <div class="project-card h-80 relative">
-                    <div class="project-inner h-full w-full rounded-xl shadow-md">
-                        <div class="project-front bg-gray-50 p-6 rounded-xl h-full flex flex-col">
-                            <div class="bg-purple-100 w-16 h-16 rounded-lg flex items-center justify-center mb-4">
-                                <i class="fas fa-palette text-blue-600 text-2xl"></i>
-                            </div>
-                            <h3 class="text-xl font-bold mb-2">Serviços Gráficos</h3>
-                            <p class="text-gray-600 mb-4">Serviços graficos, impressões e digital.</p>
-                            <div class="mt-auto flex flex-wrap gap-2">
-                                <span class="bg-purple-100 text-purple-800 text-xs px-3 py-1 rounded-full">CorelDRAW</span>
-                                <span class="bg-purple-100 text-purple-800 text-xs px-3 py-1 rounded-full">Canva</span>
-                            </div>
-                        </div>
-                        <div class="project-back bg-gradient-to-br from-purple-600 to-pink-600 p-6 rounded-xl h-full flex flex-col justify-center items-center text-white">
-                            <h3 class="text-xl font-bold mb-4 text-center">Serviços Gráficos</h3>
-                            <p class="text-center mb-6">Artes, cartões, panfletos, templates, camisas, gravações.</p>
-                            <div class="flex space-x-4">
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Project 3 -->
-                <div class="project-card h-80 relative">
-                    <div class="project-inner h-full w-full rounded-xl shadow-md">
-                        <div class="project-front bg-gray-50 p-6 rounded-xl h-full flex flex-col">
-                            <div class="bg-green-100 w-16 h-16 rounded-lg flex items-center justify-center mb-4">
-                                <i class="fas fa-user-tie text-blue-600 text-2xl"></i>
-                            </div>
-                            <h3 class="text-xl font-bold mb-2">Suporte Personalizado</h3>
-                            <p class="text-gray-600 mb-4">Acesso remoto, consultoria, redes, AI e treinamentos.</p>
-                            <div class="mt-auto flex flex-wrap gap-2">
-                                <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full">Suporte</span>
-                                <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full">Redes/Wifi</span>
-                                <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full">Consultoria</span>
-                            </div>
-                        </div>
-                        <div class="project-back bg-gradient-to-br from-green-600 to-teal-600 p-6 rounded-xl h-full flex flex-col justify-center items-center text-white">
-                            <h3 class="text-xl font-bold mb-4 text-center">Suporte Personalizado</h3>
-                            <p class="text-center mb-6">Acesso remoto, consultoria, redes, AI e treinamentos.</p>
-                            <div class="flex space-x-4">
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="text-center mt-12">
-                <a href="#" class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-blue-600 hover:bg-blue-700 transition">
-                    Projetos
-                    <i class="fas fa-arrow-right ml-2"></i>
-                </a>
-            </div>
-        </div>
-    </section>
+<section id="trajetoria"><div class="wrap">
+<p class="kicker">Trajetória</p><h2>Experiência profissional</h2>
+<ol class="timeline">
+<li class="reveal"><span class="when">2026 — atual</span><h3>Professor Bolsista — Curso Técnico de Redes de Computadores</h3><p><strong>SEDUC-MA, rede pública de ensino.</strong> Planejamento e condução de aulas teóricas e práticas, materiais didáticos, avaliações e práticas em laboratório.</p></li>
+<li class="reveal"><span class="when">Abr/2025 — Mar/2026</span><h3>Analista de Suporte Júnior</h3><p><strong>Stefanini Brasil.</strong> Suporte N1 presencial e remoto, hardware, software, sistemas, e-mail, impressoras, periféricos, conectividade, chamados e escalonamento.</p></li>
+<li class="reveal"><span class="when">Dez/2017 — 2025</span><h3>Supervisor Operacional, com atuação anterior em TI</h3><p><strong>Grupo CETSEG.</strong> Começou em TI com infraestrutura, redes e sistemas corporativos; depois acompanhou equipes, escalas, jornadas, ocorrências, processos e fornecedores.</p></li>
+<li class="reveal"><span class="when">Ago/2015 — Mai/2017</span><h3>Analista de Suporte</h3><p><strong>Sonda IT.</strong> Atendimento técnico, equipamentos, sistemas, conectividade, diagnóstico de incidentes e encaminhamento de demandas.</p></li>
+<li class="reveal"><span class="when">2014 — 2015</span><h3>Técnico de Infraestrutura / Suporte Júnior</h3><p><strong>Capgemini.</strong> Suporte técnico, infraestrutura e resolução de problemas de TI.</p></li>
+<li class="reveal"><span class="when">2012 — 2014</span><h3>Suporte Técnico em Redes</h3><p><strong>Alemanha Veículos.</strong> Suporte a computadores, redes e equipamentos no ambiente de TI.</p></li>
+</ol></div></section>
 
-    <!-- Experience Section -->
-    <section class="py-20 bg-gray-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold mb-4">Minhas<span class="gradient-text"> Experiências</span></h2>
-                <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto"></div>
-            </div>
-            
-            <div class="relative">
-                <!-- Timeline bar -->
-                <div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-1 bg-gradient-to-b from-blue-500 to-purple-500 transform -translate-x-1/2"></div>
-               
-                
-                     <!-- Experience 1 -->
-                     <div class="flex flex-col md:flex-row mb-12">
-                        <div class="md:w-1/2 md:pr-12 mb-6 md:mb-0 text-right">
-                            <h3 class="text-xl font-bold">Analista de Suporte Jr</h3>
-                            <p class="text-blue-600">Stefanini Group</p>
-                            <p class="text-gray-500">Abr/2025 - Atualmente </p>
-                        </div>
-                        <div class="hidden md:flex md:w-1/12 justify-center items-start">
-                            <div class="w-6 h-6 rounded-full bg-blue-500 border-4 border-white shadow-md"></div>
-                        </div>
-                        <div class="md:w-1/2 md:pl-12">
-                            <div class="bg-white p-6 rounded-xl shadow-md card-hover">
-                                <ul class="list-disc pl-5 text-gray-700 space-y-2">
-                                    <li>Atender solicitações de serviço de usuários e acompanhar todo o ciclo do chamado.</li>
-                                    <li>Prestar suporte técnico (presencial e remoto) a usuários de hardware, software e redes.</li>
-                                    <li>Controle e reposição de materiais de informática, assegurando a continuidade das operações de TI.</li>
-                                    <li>Monitorar ativos de rede, Identificar e diagnosticar falhas e Solucionar incidentes.</li>
-                                    <li>Documentar procedimentos e atualizações de incidentes na base de conhecimento.</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    
-                
-                <!-- Experience 1 -->
-                <div class="flex flex-col md:flex-row mb-12">
-                    <div class="md:w-1/2 md:pr-12 order-last md:order-first">
-                        <div class="bg-white p-6 rounded-xl shadow-md card-hover">
-                            <ul class="list-disc pl-5 text-gray-700 space-y-2">
-                                <li>Atendimento help desk com foco em resolução de problemas técnicos de usuários. </li>
-                                <li>Manutenção de computadores e impressoras, garantindo a disponibilidade dos equipamentos para os usuários.</li>
-                                <li>Controle e reposição de materiais de informática, assegurando a continuidade das operações de TI.</li>
-                                <li>Implantação e suporte sistema interno.</li>
-                                <li>Controle e politicas de acesso ao sistema interno, criação de emails</li>
-                                <li>Controle e reposição de materiais de informática, assegurando a continuidade das operações de TI.</li>
-                           
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="hidden md:flex md:w-1/12 justify-center items-start order-none">
-                        <div class="w-6 h-6 rounded-full bg-purple-500 border-4 border-white shadow-md"></div>
-                    </div>
-                    <div class="md:w-1/2 md:pl-12 mb-6 md:mb-0 text-left order-first md:order-last">
-                        <h3 class="text-xl font-bold">Assistente de TI</h3>
-                        <p class="text-purple-600">Grupo CET-SEG</p>
-                        <p class="text-gray-500">Dez/2017 - Abr/2025</p>
-                    </div>
-                </div>
-                
-                <!-- Experience 2 -->
-                <div class="flex flex-col md:flex-row mb-12">
-                    <div class="md:w-1/2 md:pr-12 mb-6 md:mb-0 text-right">
-                        <h3 class="text-xl font-bold">Analista de Suporte N1</h3>
-                        <p class="text-blue-600">Sonda IT</p>
-                        <p class="text-gray-500">Ago/2015 - Mai/2017 </p>
-                    </div>
-                    <div class="hidden md:flex md:w-1/12 justify-center items-start">
-                        <div class="w-6 h-6 rounded-full bg-blue-500 border-4 border-white shadow-md"></div>
-                    </div>
-                    <div class="md:w-1/2 md:pl-12">
-                        <div class="bg-white p-6 rounded-xl shadow-md card-hover">
-                            <ul class="list-disc pl-5 text-gray-700 space-y-2">
-                                <li>Atendimento help desk com foco em resolução de problemas técnicos de usuários e cumprimento de SLAs. </li>
-                                <li>Manutenção de computadores e impressoras, garantindo a disponibilidade dos equipamentos para os usuários.</li>
-                                <li>Controle e reposição de materiais de informática, assegurando a continuidade das operações de TI.</li>
-                                <li>Instalação e configuração de softwares, assegurando o bom funcionamento das operações de TI.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Experience 3 -->
-                <div class="flex flex-col md:flex-row mb-12">
-                    <div class="md:w-1/2 md:pr-12 order-last md:order-first">
-                        <div class="bg-white p-6 rounded-xl shadow-md card-hover">
-                            <ul class="list-disc pl-5 text-gray-700 space-y-2">
-                                <li>Atendimento help desk com foco em resolução de problemas técnicos de usuários e cumprimento de SLAs. </li>
-                                <li>Manutenção de computadores e impressoras, garantindo a disponibilidade dos equipamentos para os usuários.</li>
-                                <li>Controle e reposição de materiais de informática, assegurando a continuidade das operações de TI.</li>
-                           
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="hidden md:flex md:w-1/12 justify-center items-start order-none">
-                        <div class="w-6 h-6 rounded-full bg-purple-500 border-4 border-white shadow-md"></div>
-                    </div>
-                    <div class="md:w-1/2 md:pl-12 mb-6 md:mb-0 text-left order-first md:order-last">
-                        <h3 class="text-xl font-bold">Técnico de Suporte N1 </h3>
-                        <p class="text-purple-600">Capgemini</p>
-                        <p class="text-gray-500">Set/2014 - Jul/2015</p>
-                    </div>
-                </div>
-                
-                <!-- Experience 4 -->
-                <div class="flex flex-col md:flex-row">
-                    <div class="md:w-1/2 md:pr-12 mb-6 md:mb-0 text-right">
-                        <h3 class="text-xl font-bold">Técnico de Suporte</h3>
-                        <p class="text-blue-600">Alemanha Veiculos</p>
-                        <p class="text-gray-500">Jun/2010 - Fev/2012 </p>
-                    </div>
-                    <div class="hidden md:flex md:w-1/12 justify-center items-start">
-                        <div class="w-6 h-6 rounded-full bg-blue-500 border-4 border-white shadow-md"></div>
-                    </div>
-                    <div class="md:w-1/2 md:pl-12">
-                        <div class="bg-white p-6 rounded-xl shadow-md card-hover">
-                            <ul class="list-disc pl-5 text-gray-700 space-y-2">
-                                <li>Administração e monitoramento da rede interna, com suporte ao usuário. </li>
-                                <li>Verificação contínua do funcionamento de hardwares e softwares, com execução de rotinas de backup e implantação de novas operações de call center. </li>
-                                <li>Controle de materiais de reposição para garantir a disponibilidade de equipamentos e serviços de TI</li>
-                                
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="alt" id="formacao"><div class="wrap">
+<p class="kicker">Formação</p><h2>Formação e capacitações</h2>
+<div class="grid grid-2">
+<article class="card reveal"><h3>Tecnologia em Redes de Computadores</h3><p>Faculdade CET — Teresina. Conclusão em 2012.</p></article>
+<article class="card reveal"><h3>Cursos e estudos</h3><ul class="tags"><li>Cisco Networking Basics</li><li>Cisco Networking Essentials</li><li>CCNA SRWE v7 — estudos</li><li>Cybersecurity Essentials</li><li>Endpoint Security — Cisco</li><li>AWS Fundamentos</li><li>Huawei ICT Cloud</li><li>MikroTik fundamentos</li><li>ITIL fundamentos</li><li>ISO 27001 fundamentos</li></ul></article>
+</div></div></section>
 
-    <!-- Contact Section -->
-    <section id="contato" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold mb-4">Entre em <span class="gradient-text">Contato</span></h2>
-                <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto"></div>
-            </div>
-            
-            <div class="flex flex-col md:flex-row gap-12">
-                <div class="md:w-1/2">
-                    <h3 class="text-2xl font-bold mb-6">Tem uma ideia? Vamos dar vida a ela!</h3>
-                    <p class="text-gray-700 mb-8">
-                        Entre em contato caso tenha alguma dúvida ou oportunidade. Estou sempre aberto a discutir novos projetos, ideias criativas ou oportunidades de fazer parte da sua visão.
-                    </p>
-                    
-                    <div class="space-y-6">
-                        <div class="flex items-start">
-                            <div class="bg-blue-100 p-3 rounded-lg mr-4">
-                                <i class="fas fa-envelope text-blue-600"></i>
-                            </div>
-                            <div>
-                                <h4 class="font-bold text-gray-800">E-mail</h4>
-                                <p class="text-gray-600">mirosk8@hotmail.com</p>
-                            </div>
-                        </div>
-                        
-                        <div class="flex items-start">
-                            <div class="bg-purple-100 p-3 rounded-lg mr-4">
-                                <i class="fas fa-phone-alt text-purple-600"></i>
-                            </div>
-                            <div>
-                                <h4 class="font-bold text-gray-800">Telefone</h4>
-                                <p class="text-gray-600">86 9 9571-2275</p>
-                            </div>
-                        </div>
-                        
-                        <div class="flex items-start">
-                            <div class="bg-green-100 p-3 rounded-lg mr-4">
-                                <i class="fas fa-map-marker-alt text-green-600"></i>
-                            </div>
-                            <div>
-                                <h4 class="font-bold text-gray-800">Localização</h4>
-                                <p class="text-gray-600">Teresina-PI</p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="mt-10">
-                        <h4 class="font-bold text-gray-800 mb-4">Sigam-me os bons!</h4>
-                        <div class="flex space-x-4">
-                            <a href="https://www.linkedin.com/in/ramirosousa/" class="bg-gray-100 hover:bg-blue-600 hover:text-white w-10 h-10 rounded-full flex items-center justify-center transition" aria-label="LinkedIn">
-                                <i class="fab fa-linkedin-in text-blue-600 hover:text-white"></i>
-                            </a>
-                            <a href="https://github.com/RamiroSousa" class="bg-gray-100 hover:bg-gray-800 hover:text-white w-10 h-10 rounded-full flex items-center justify-center transition" aria-label="GitHub">
-                                <i class="fab fa-github text-gray-800 hover:text-white"></i>
-                            </a>
-                            <a href="https://www.instagram.com/ramiro_bir_network/" class="bg-gray-100 hover:bg-blue-400 hover:text-white w-10 h-10 rounded-full flex items-center justify-center transition" aria-label="Instagram">
-                                <i class="fab fa-instagram text-blue-400 hover:text-white"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="md:w-1/2">
-                  <form action="https://formsubmit.co/mirosk8@hotmail.com" method="POST" class="bg-gray-50 p-8 rounded-xl shadow-sm">
-    <!-- Assunto do e-mail -->
-    <input type="hidden" name="_subject" value="Novo contato do portfólio!">
-    
-    <!-- Página de redirecionamento após envio -->
-    <input type="hidden" name="_next" value="obrigado.html">
-    
-        <!-- Configuração anti-spam -->
-    <input type="hidden" name="_captcha" value="false">
-    
-    <!-- Seus campos atuais permanecem iguais -->
-    <div class="mb-6">
-        <label for="name" class="block text-gray-700 font-medium mb-2">Seu Nome</label>
-        <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Digite seu nome">
-    </div>
-    
-    <div class="mb-6">
-        <label for="email" class="block text-gray-700 font-medium mb-2">Seu Email</label>
-        <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Digite seu email">
-    </div>
-    
-    <div class="mb-6">
-        <label for="subject" class="block text-gray-700 font-medium mb-2">Assunto</label>
-        <input type="text" id="subject" name="subject" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Qual o assunto?">
-    </div>
-    
-    <div class="mb-6">
-        <label for="message" class="block text-gray-700 font-medium mb-2">Sua Mensagem</label>
-        <textarea id="message" name="message" rows="5" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Digite sua mensagem"></textarea>
-    </div>
-    
-    <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 px-4 rounded-lg transition transform hover:scale-105">
-        Enviar Mensagem
-    </button>
-</form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-gray-900 text-white py-12">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row justify-between items-center">
-                <div class="mb-6 md:mb-0">
-                    <span class="text-xl font-bold gradient-text">Ramiro Sousa</span>
-                    <p class="text-gray-400 mt-2">Analista de Suporte e Redes</p>
-                </div>
-                
-                <div class="flex space-x-6">
-                    <a href="https://www.linkedin.com/in/ramirosousa/" class="text-gray-400 hover:text-white transition" aria-label="LinkedIn">
-                        <i class="fab fa-linkedin-in text-2xl"></i>
-                    </a>
-                    <a href="https://github.com/RamiroSousa" class="text-gray-400 hover:text-white transition" aria-label="GitHub">
-                        <i class="fab fa-github text-2xl"></i>
-                    </a>
-                    <a href="https://www.instagram.com/ramiro_bir_network/" class="text-gray-400 hover:text-white transition" aria-label="Instagram">
-                        <i class="fab fa-instagram text-2xl"></i>
-                    </a>
-                </div>
-            </div>
-            
-            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-                <p>&copy; 2025 @RamiroSousa.</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            // Mobile menu toggle
-            const menuBtn = document.getElementById('menu-btn');
-            const mobileMenu = document.getElementById('mobile-menu');
-            
-            menuBtn.addEventListener('click', function() {
-                mobileMenu.classList.toggle('hidden');
-            });
-            
-            // Typed.js initialization
-            new Typed('.typed', {
-                strings: [
-                    'Analista de Suporte^1000',
-                    'Analista de Redes^1000',
-                    'Apaixonado por Tecnologia^1000'
-                ],
-                typeSpeed: 60,
-                backSpeed: 40,
-                backDelay: 1000,
-                startDelay: 500,
-                loop: true,
-                smartBackspace: true,
-                showCursor: true,
-                cursorChar: '|',
-                autoInsertCss: true,
-                onStringTyped: (arrayPos, self) => {
-                    const cursor = document.querySelector('.typed-cursor');
-                    if (cursor) {
-                        const textHeight = document.querySelector('.typed').offsetHeight;
-                        cursor.style.fontSize = textHeight + 'px';
-                        cursor.style.lineHeight = textHeight + 'px';
-                    }
-                }
-            });
-            
-            // Animate skill bars on scroll
-            const skillBars = document.querySelectorAll('.skill-progress');
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        const width = entry.target.style.width;
-                        entry.target.style.width = '0';
-                        setTimeout(() => {
-                            entry.target.style.width = width;
-                        }, 100);
-                    }
-                });
-            }, {threshold: 0.5});
-            
-            skillBars.forEach(bar => {
-                observer.observe(bar);
-            });
-        });
-    </script>
+<section id="contato"><div class="wrap"><div class="contact-box reveal">
+<div><p class="kicker">Contato</p><h2>Vamos construir o próximo projeto?</h2>
+<p class="section-lead" style="margin-bottom:0">Aberto a liderança de projetos e equipes no ensino técnico, oportunidades em TI e consultorias em redes, suporte, infraestrutura e treinamento. Base em Teresina-PI.</p></div>
+<div class="actions" style="margin-top:0"><a class="btn btn-primary" href="https://www.linkedin.com/in/ramirosousa/" target="_blank" rel="noopener">Falar no LinkedIn</a><a class="btn btn-ghost" href="mailto:mirosk8@hotmail.com">Enviar e-mail</a><a class="btn btn-ghost" href="https://github.com/RamiroSousa" target="_blank" rel="noopener">Ver GitHub</a></div>
+</div></div></section>
+</main>
+<footer><div class="wrap footer-row"><span>© 2026 Ramiro Sousa. Redes, infraestrutura e ensino técnico.</span><span>Teresina-PI • <a href="#inicio">Voltar ao topo</a></span></div></footer>
+<script>
+(function(){
+"use strict";
+var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var btn=document.getElementById("menuBtn"),menu=document.getElementById("menu");
+btn.addEventListener("click",function(){var open=menu.classList.toggle("open");btn.setAttribute("aria-expanded",String(open));});
+menu.addEventListener("click",function(e){if(e.target.closest("a")){menu.classList.remove("open");btn.setAttribute("aria-expanded","false");}});
+// Terminal CLI: Cisco IOS + Linux typing animation
+(function(){
+  var cli=document.getElementById("cli");
+  if(!cli||reduced)return; // reduced motion keeps the static terminal already in the HTML
+  var steps=[
+    {prompt:"Router#",cls:"prompt-cisco",cmd:"show ip interface brief",out:["GigabitEthernet0/0  192.168.1.1  up/up","GigabitEthernet0/1  10.0.0.1     up/up"]},
+    {prompt:"Router#",cls:"prompt-cisco",cmd:"ping 8.8.8.8",out:["!!!!!  Success rate is 100 percent (5/5)"]},
+    {prompt:"ramiro@linux:~$",cls:"prompt",cmd:"ip -br addr",out:["eth0  UP  192.168.1.10/24","wlan0 UP  192.168.1.11/24"]},
+    {prompt:"ramiro@linux:~$",cls:"prompt",cmd:"systemctl status networking",out:["● networking.service — active (running)"]},
+    {prompt:"ramiro@linux:~$",cls:"prompt",cmd:"whoami",out:["professor de redes • infraestrutura • operações"]}
+  ];
+  var si=0;
+  function esc(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+  function render(doneLines,current,typed){
+    var html="";
+    doneLines.forEach(function(l){html+='<div class="term-line">'+l+'</div>';});
+    if(current){html+='<div class="term-line"><span class="'+current.cls+'">'+esc(current.prompt)+'</span> '+esc(typed)+'<span class="term-caret"></span></div>';}
+    cli.innerHTML=html;
+  }
+  function runStep(){
+    var step=steps[si],done=[],ci=0;
+    // keep previous command visible while typing the next one, like a real terminal scroll
+    if(si>0){var prev=steps[si-1];done.push('<span class="'+prev.cls+'">'+esc(prev.prompt)+'</span> '+esc(prev.cmd));prev.out.forEach(function(o){done.push('<span class="term-out">'+esc(o)+'</span>');});}
+    (function type(){
+      render(done,step,step.cmd.slice(0,ci));
+      if(ci<step.cmd.length){ci++;setTimeout(type,42+Math.random()*46);return;}
+      setTimeout(function(){
+        var lines=done.concat(['<span class="'+step.cls+'">'+esc(step.prompt)+'</span> '+esc(step.cmd)]);
+        step.out.forEach(function(o){lines.push('<span class="term-out">'+esc(o)+'</span>');});
+        var html="";lines.forEach(function(l){html+='<div class="term-line">'+l+'</div>';});
+        html+='<div class="term-line"><span class="'+step.cls+'">'+esc(step.prompt)+'</span> <span class="term-caret"></span></div>';
+        cli.innerHTML=html;
+        si=(si+1)%steps.length;
+        setTimeout(runStep,2100);
+      },420);
+    })();
+  }
+  setTimeout(runStep,700);
+})();
+var roles=["Professor de Redes de Computadores","Infraestrutura e operações de TI","Líder de projetos e equipes","Consultoria em redes e suporte"];
+var typed=document.getElementById("typed");
+if(!reduced&&typed){var ri=0,ci=roles[0].length,deleting=true;(function tick(){var word=roles[ri];typed.textContent=word.slice(0,ci);var delay=deleting?34:58;if(deleting&&ci===0){deleting=false;ri=(ri+1)%roles.length;delay=260;}else if(!deleting&&ci===roles[ri].length){deleting=true;delay=2100;}else{ci+=deleting?-1:1;}setTimeout(tick,delay);})();}
+var revealEls=document.querySelectorAll(".reveal");
+if(reduced||!("IntersectionObserver" in window)){revealEls.forEach(function(el){el.classList.add("visible");});}
+else{var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add("visible");io.unobserve(en.target);}});},{threshold:.14});revealEls.forEach(function(el){io.observe(el);});}
+document.querySelectorAll("[data-count]").forEach(function(el){var target=parseInt(el.getAttribute("data-count"),10);if(reduced||!target){el.textContent=target;return;}var start=null;function step(ts){if(!start)start=ts;var p=Math.min((ts-start)/1100,1);el.textContent=Math.round(target*p);if(p<1)requestAnimationFrame(step);}requestAnimationFrame(step);});
+var canvas=document.getElementById("net");if(!canvas||reduced)return;
+var ctx=canvas.getContext("2d"),nodes=[],packets=[],W=0,H=0,running=true,raf=null;
+function pick(p){p.a=Math.floor(Math.random()*nodes.length);var best=null,bd=1e9;nodes.forEach(function(n,i){if(i===p.a)return;var d=Math.hypot(n.x-nodes[p.a].x,n.y-nodes[p.a].y);if(d<bd){bd=d;best=i;}});p.b=best===null?p.a:best;p.t=0;}
+function resize(){var r=canvas.parentElement.getBoundingClientRect();var dpr=Math.min(window.devicePixelRatio||1,2);W=r.width;H=r.height;canvas.width=W*dpr;canvas.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);var count=Math.max(26,Math.min(64,Math.floor(W/24)));nodes=Array.from({length:count},function(){return{x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.28,vy:(Math.random()-.5)*.28,r:Math.random()*1.8+1.1};});packets=Array.from({length:14},function(){return{a:0,b:1,t:Math.random(),s:.002+Math.random()*.004};});packets.forEach(pick);}
+function draw(){if(!running){raf=null;return;}ctx.clearRect(0,0,W,H);
+nodes.forEach(function(n){n.x+=n.vx;n.y+=n.vy;if(n.x<0||n.x>W)n.vx*=-1;if(n.y<0||n.y>H)n.vy*=-1;});
+for(var i=0;i<nodes.length;i++){for(var j=i+1;j<nodes.length;j++){var a=nodes[i],b=nodes[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<150){ctx.strokeStyle="rgba(56,225,255,"+(0.20*(1-d/150)).toFixed(3)+")";ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();}}}
+nodes.forEach(function(n){ctx.fillStyle="rgba(140,230,255,.9)";ctx.beginPath();ctx.arc(n.x,n.y,n.r,0,Math.PI*2);ctx.fill();});
+packets.forEach(function(p){var a=nodes[p.a],b=nodes[p.b];if(!a||!b){pick(p);return;}p.t+=p.s;if(p.t>=1){pick(p);return;}var x=a.x+(b.x-a.x)*p.t,y=a.y+(b.y-a.y)*p.t;ctx.fillStyle="rgba(183,166,255,.95)";ctx.beginPath();ctx.arc(x,y,2.4,0,Math.PI*2);ctx.fill();});
+raf=requestAnimationFrame(draw);}
+resize();draw();window.addEventListener("resize",resize);
+if("IntersectionObserver" in window){new IntersectionObserver(function(entries){running=entries[0].isIntersecting;if(running&&!raf)draw();}).observe(canvas);}
+document.addEventListener("visibilitychange",function(){running=!document.hidden;if(running&&!raf)draw();});
+})();
+</script>
 </body>
 </html>
